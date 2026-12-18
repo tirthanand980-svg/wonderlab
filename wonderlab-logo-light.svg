@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150">
+<g transform="translate(8 10)">
+ <circle cx="62" cy="62" r="52" fill="#F6C84F" stroke="#10243A" stroke-width="7"/>
+ <path d="M62 22v-10M62 112v10M22 62H12M112 62h10M34 34l-8-8M90 90l8 8M90 34l8-8M34 90l-8 8" stroke="#E56B59" stroke-width="7" stroke-linecap="round"/>
+ <path d="M62 39c-17 0-28 12-28 28 0 11 6 18 13 26 4 5 5 9 5 14h20c0-5 1-9 5-14 7-8 13-15 13-26 0-16-11-28-28-28Z" fill="#FFF9E9" stroke="#10243A" stroke-width="5"/>
+ <path d="M50 108h24M53 117h18" stroke="#10243A" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="145" y="82" font-family="Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#FFFFFF">WONDERLAB</text>
+<text x="149" y="119" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#F6C84F">WHERE CURIOSITY MEETS CREATIVITY</text>
+</svg>
