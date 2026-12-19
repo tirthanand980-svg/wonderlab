@@ -207,3 +207,88 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* PROFESSIONAL ABOUT ME SECTION */
+
+.about-profile {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 65px;
+  align-items: center;
+  margin-top: 45px;
+}
+
+.about-photo {
+  width: 100%;
+  max-width: 380px;
+  margin: auto;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #f0f5f1;
+  box-shadow: 10px 10px 0 #F6C84F;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-content h2 {
+  margin: 8px 0 12px;
+}
+
+.about-label {
+  color: #E56B56;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.about-content h3 {
+  color: #159E9A;
+  font-size: 19px;
+  margin: 0 0 22px;
+}
+
+.about-content p {
+  color: #586675;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 15px;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 22px;
+  background: #10243A;
+  color: white;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.about-button:hover {
+  background: #159E9A;
+}
+
+@media (max-width: 700px) {
+  .about-profile {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-photo {
+    max-width: 300px;
+  }
+
+  .about-photo img {
+    height: 350px;
+  }
+
+  .about-content h2 {
+    font-size: 38px;
+  }
+}
