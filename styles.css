@@ -296,3 +296,59 @@
 .spirolaterals-thumbnail {
   transform: scale(1.15);
 }
+
+/* ACTIVITY SEARCH AND FILTER */
+
+.activity-tools {
+  display: flex;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.activity-tools input,
+.activity-tools select {
+  padding: 14px 18px;
+  border: 2px solid #dce3e9;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #10243A;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.activity-tools input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.activity-tools select {
+  min-width: 210px;
+  cursor: pointer;
+}
+
+.activity-tools input:focus,
+.activity-tools select:focus {
+  border-color: #F6C84F;
+  box-shadow: 0 0 0 3px rgba(246, 200, 79, 0.2);
+}
+
+#noActivityResults {
+  color: #64748b;
+  font-size: 16px;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .activity-tools {
+    flex-direction: column;
+  }
+
+  .activity-tools input,
+  .activity-tools select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
