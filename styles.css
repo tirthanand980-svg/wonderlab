@@ -437,3 +437,25 @@
   object-fit: contain !important;
   object-position: center !important;
 }
+/* MAGICAL MIRROR - MOBILE THUMBNAIL FIX */
+@media (max-width: 600px) {
+
+  .resource-card .resource-image:has(.magical-mirror-thumbnail) {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    overflow: visible !important;
+  }
+
+  .resource-card .magical-mirror-thumbnail {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+
+}
