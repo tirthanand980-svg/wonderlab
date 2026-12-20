@@ -658,43 +658,24 @@
             drop-shadow(0 0 30px rgba(246, 200, 79, 0.7));
   }
 }
-/* WONDERLAB ORBIT ANIMATION */
+/* WONDERLAB ROTATING ORBITS */
 
-.hero-art .orbit-one {
-  animation: orbitRotate 18s linear infinite;
-  transform-origin: center center;
+.hero-art .orbit {
+  animation: wonderOrbit 25s linear infinite !important;
+  transform-origin: 50% 50%;
+  will-change: transform;
 }
 
 .hero-art .orbit-two {
-  animation: orbitRotateReverse 24s linear infinite;
-  transform-origin: center center;
+  animation-direction: reverse !important;
+  animation-duration: 35s !important;
 }
 
-@keyframes orbitRotate {
+@keyframes wonderOrbit {
   from {
-    transform: rotate(0deg);
+    rotate: 0deg;
   }
   to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes orbitRotateReverse {
-  from {
-    transform: rotate(360deg);
-  }
-  to {
-    transform: rotate(0deg);
-  }
-}
-
-/* Keep animation gentle on mobile */
-@media (max-width: 620px) {
-  .hero-art .orbit-one {
-    animation-duration: 24s;
-  }
-
-  .hero-art .orbit-two {
-    animation-duration: 30s;
+    rotate: 360deg;
   }
 }
