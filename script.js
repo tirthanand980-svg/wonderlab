@@ -55,3 +55,32 @@ document.addEventListener("DOMContentLoaded", () => {
   searchInput.addEventListener("input", filterActivities);
   filterSelect.addEventListener("change", filterActivities);
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const filterButtons = document.querySelectorAll(".resource-filter");
+  const resourceCards = document.querySelectorAll(
+    ".explore-section .resource-card"
+  );
+
+  if (!filterButtons.length || !resourceCards.length) return;
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      const selectedFilter = button.dataset.filter;
+
+      filterButtons.forEach(item => {
+        item.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      resourceCards.forEach(card => {
+        const category = card.dataset.category;
+        const showCard =
+          selectedFilter === "all" || category === selectedFilter;
+
+        card.style.display = showCard ? "" : "none";
+      });
+    });
+  });
+});
