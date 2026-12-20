@@ -658,24 +658,32 @@
             drop-shadow(0 0 30px rgba(246, 200, 79, 0.7));
   }
 }
-/* WONDERLAB ROTATING ORBITS */
+/* WONDERLAB ORBIT ROTATION */
 
-.hero-art .orbit {
-  animation: wonderOrbit 25s linear infinite !important;
-  transform-origin: 50% 50%;
-  will-change: transform;
+.hero-art .orbit-one {
+  animation: rotateOrbitOne 20s linear infinite !important;
+  transform-origin: center;
 }
 
 .hero-art .orbit-two {
-  animation-direction: reverse !important;
-  animation-duration: 35s !important;
+  animation: rotateOrbitTwo 28s linear infinite !important;
+  transform-origin: center;
 }
 
-@keyframes wonderOrbit {
+@keyframes rotateOrbitOne {
   from {
-    rotate: 0deg;
+    transform: rotate(0deg);
   }
   to {
-    rotate: 360deg;
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateOrbitTwo {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
   }
 }
