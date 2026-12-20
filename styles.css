@@ -635,3 +635,20 @@
     transform: scale(0.8);
   }
 }
+/* WONDERLAB LIGHTBULB GLOW EFFECT */
+
+.bulb {
+  position: relative;
+  filter: drop-shadow(0 0 12px rgba(246, 200, 79, 0.45));
+  animation: bulbGlow 3s ease-in-out infinite;
+}
+
+@keyframes bulbGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(246, 200, 79, 0.35));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 24px rgba(246, 200, 79, 0.8));
+  }
+}
