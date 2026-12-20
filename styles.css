@@ -420,3 +420,20 @@
   object-fit: contain !important;
   object-position: center !important;
 }
+/* SHOW COMPLETE MAGICAL MIRROR THUMBNAIL */
+.resource-card .resource-image:has(.magical-mirror-thumbnail) {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  overflow: visible !important;
+}
+
+.resource-card .magical-mirror-thumbnail {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
