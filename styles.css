@@ -420,69 +420,42 @@
   object-fit: contain !important;
   object-position: center !important;
 }
-/* SHOW COMPLETE MAGICAL MIRROR THUMBNAIL */
+/* MAGICAL MIRROR - COMPLETE IMAGE FIX */
+
 .resource-card .resource-image:has(.magical-mirror-thumbnail) {
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: auto !important;
-  overflow: visible !important;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  overflow: visible;
 }
 
 .resource-card .magical-mirror-thumbnail {
-  display: block !important;
-  width: 100% !important;
-  height: auto !important;
-  max-width: 100% !important;
-  max-height: none !important;
-  object-fit: contain !important;
-  object-position: center !important;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
 }
-/* MAGICAL MIRROR - MOBILE THUMBNAIL FIX */
-@media (max-width: 600px) {
 
-  .resource-card .resource-image:has(.magical-mirror-thumbnail) {
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    aspect-ratio: auto !important;
-    overflow: visible !important;
+/* MOBILE DISPLAY */
+@media (max-width: 700px) {
+  .resource-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .resource-card .resource-image {
+    min-width: 0;
+    width: 100%;
   }
 
   .resource-card .magical-mirror-thumbnail {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    object-fit: contain !important;
-    object-position: center !important;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
   }
-
 }
-/* MAGICAL MIRROR - FIX LEFT SIDE CROPPING ON MOBILE */
-@media (max-width: 600px) {
 
-  .resource-card .resource-image:has(.magical-mirror-thumbnail) {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    overflow: visible !important;
-    aspect-ratio: auto !important;
-  }
 
-  .resource-card .magical-mirror-thumbnail {
-    display: block !important;
-    position: static !important;
-    width: 100% !important;
-    height: auto !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin: 0 auto !important;
-    object-fit: contain !important;
-    object-position: center center !important;
-    transform: none !important;
-  }
-
-}
