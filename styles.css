@@ -459,3 +459,30 @@
   }
 
 }
+/* MAGICAL MIRROR - FIX LEFT SIDE CROPPING ON MOBILE */
+@media (max-width: 600px) {
+
+  .resource-card .resource-image:has(.magical-mirror-thumbnail) {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    aspect-ratio: auto !important;
+  }
+
+  .resource-card .magical-mirror-thumbnail {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: none !important;
+  }
+
+}
