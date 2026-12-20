@@ -687,3 +687,22 @@
     transform: rotate(0deg);
   }
 }
+/* WONDERLAB MOBILE TICKER FIX */
+@media (max-width: 620px) {
+  .ticker {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .ticker > div {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 13px;
+    letter-spacing: 1px;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+  }
+}
