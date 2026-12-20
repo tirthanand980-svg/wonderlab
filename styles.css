@@ -403,3 +403,20 @@
   object-fit: contain !important;
   object-position: center;
 }
+/* COMPLETE PERSISTENCE OF VISION THUMBNAIL */
+.resource-card .resource-image:has(.persistence-thumbnail) {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  overflow: visible !important;
+}
+
+.resource-card .persistence-thumbnail {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
