@@ -352,3 +352,47 @@
     box-sizing: border-box;
   }
 }
+
+/* EXPLORE AND LEARN FILTER BUTTONS */
+
+.resource-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.resource-filter {
+  padding: 12px 24px;
+  border: 2px solid #10243A;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #10243A;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.resource-filter:hover,
+.resource-filter.active {
+  background: #10243A;
+  color: #ffffff;
+}
+
+.resource-filter:focus-visible {
+  outline: 3px solid #F6C84F;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .resource-filters {
+    gap: 8px;
+  }
+
+  .resource-filter {
+    padding: 10px 18px;
+  }
+}
