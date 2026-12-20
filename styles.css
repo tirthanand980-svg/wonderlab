@@ -695,22 +695,27 @@
     white-space: nowrap;
     box-sizing: border-box;
   }
-
-  .ticker > div {
-    display: inline-block;
-    width: max-content;
-    padding-left: 100%;
-    animation: mobileTickerMove 18s linear infinite;
-    font-size: 13px;
-    white-space: nowrap;
+/* WONDERLAB MOBILE TICKER FIX */
+@media (max-width: 620px) {
+  .ticker {
+    width: 100%;
+    overflow: visible;
+    white-space: normal;
+    padding: 16px 15px;
+    text-align: center;
+    line-height: 2;
+    font-size: 12px;
+    letter-spacing: 1px;
   }
 
-  @keyframes mobileTickerMove {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-100%);
-    }
+  .ticker > div {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .ticker span {
+    padding: 0 5px;
   }
 }
