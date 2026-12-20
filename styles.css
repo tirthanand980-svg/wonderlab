@@ -719,3 +719,9 @@
     padding: 0 5px;
   }
 }
+/* FOOTER LOGO BACKGROUND BLENDING */
+.footer img {
+  mix-blend-mode: multiply;
+  background: transparent;
+  border-radius: 10px;
+}
