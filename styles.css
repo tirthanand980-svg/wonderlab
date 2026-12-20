@@ -520,3 +520,44 @@
   transform: translateY(-3px);
   box-shadow: 0 8px 18px rgba(16, 36, 58, 0.18);
 }
+/* WONDERLAB HERO BUTTON DESIGN */
+
+.hero-actions .button-yellow {
+  background: #159E9A !important;
+  color: #ffffff !important;
+  border: 2px solid #159E9A !important;
+  border-radius: 50px;
+  padding: 14px 25px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.hero-actions .button-yellow:hover {
+  background: #10243A !important;
+  border-color: #10243A !important;
+  transform: translateY(-3px);
+}
+
+.hero-actions .text-link {
+  background: #FFFCF5;
+  color: #10243A;
+  border: 2px solid #10243A;
+  border-radius: 50px;
+  padding: 14px 25px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.hero-actions .text-link:hover {
+  background: #10243A;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
